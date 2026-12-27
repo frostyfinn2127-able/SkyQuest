@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkyQuest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>SkyQuest</h1>
+<canvas id="game" width="1000" height="600" aria-label="SkyQuest flight game"></canvas>
+<div id="actions">
+<button id="primary">Start flight</button>
+<button id="board">Leaderboard</button>
+<button id="menu" hidden>Main menu</button>
+<label id="difficultyLabel">Difficulty
+<select id="difficulty" autocomplete="off">
+<option value="easy">Easy</option>
+<option value="normal" selected>Normal</option>
+<option value="hard">Hard</option>
+</select>
+</label>
+<label id="pilotLabel">Pilot name <input id="pilot" maxlength="14" placeholder="Enter your name" autocomplete="off"></label>
+</div>
+<p>Move with WASD or arrow keys. Space or click to shoot during flight (costs 1 coin). Enter / Space to start or advance. L for leaderboard. Esc for menu.</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
